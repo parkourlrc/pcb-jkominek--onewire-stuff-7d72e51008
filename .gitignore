@@ -1,0 +1,5 @@
+*~
+*.lck
+_autosave*
+plots/
+*-backups/
